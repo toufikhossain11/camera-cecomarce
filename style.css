@@ -1,0 +1,211 @@
+*{
+    /* width: 1400px; */
+    margin: 0;
+    padding: 0;
+}
+
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.poppins-medium {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.poppins-semibold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* shared style */
+.color{
+    color: #3A3A3A;
+}
+
+
+/* section style */
+
+/* nav style */
+
+.nav-contener{
+     max-width: 1200px;
+    margin: 10px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: aquamarine; */
+    border-radius: 8px;
+    padding: 0 10px;
+   
+}
+.logo{
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.navbar{
+    display: flex;
+   gap: 30px;
+}
+.list-item{
+    list-style: none;
+}
+.a{
+    text-decoration: none;
+    padding-right: 34x;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: 0.3;
+}
+.a:hover{
+  color: rgb(102, 8, 235);
+}
+
+/* camera style */
+
+.camera-contenter{
+  max-width: 1200px;
+  display: flex;
+  margin: 0 auto;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.camara-tital{
+  font-size: 3.25rem;
+  font-weight: 700;
+}
+.camera-text{
+  font-size: 1rem;
+  font-weight: 600;
+}
+.camera-btn{
+  background-color: #E02C6D;
+  font-size: 1rem;
+  font-weight: 700;
+  color: white;
+  border: 0;
+  padding: 10px 24px;
+  border-radius: 50px;
+  transition: .3s;
+  cursor: pointer;
+  margin-top: 20px;
+}
+.camera-btn:hover{
+  background-color: red;
+
+}
+.camera-image{
+  margin: 80px 45px 100px 133px;
+
+}
+/* web-site style */
+.web-site{
+  max-width: 1110px;
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 4px 3px 20px 1px gray;
+  border-radius: 8px;
+}
+.img{
+  padding: 20px 30px;
+  margin: 0 px;
+}
+
+/* box-contener */
+.box-content{
+  max-width: 1040px;
+  margin: 50px auto;
+  justify-content: center;
+  align-items: center;
+
+}
+.box-content-tital{
+  font-size: 1.75rem;
+  margin-top: 100px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+.main-box-contener{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+.box-model{
+  max-width: 300px;
+  padding: 15px;
+  box-shadow: 4px 3px 20px 1px gray;
+  border-radius: 10px;
+}
+.box-tital{
+  font-size: 1.7rem;
+  font-weight: 600;
+}
+.box-price{
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+.box-p{
+  font-size: 0.8rem;
+}
+.see-more{
+  text-align: right;
+  color: #E02C6D;
+  font-size: 1rem;
+  margin-top: 20px;
+  cursor: pointer;
+}
+/* product-contener */
+.product-contener{
+  max-width: 1110px;
+  margin: 100px auto;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  gap: 90px;
+}
+
+.product-tital{
+  font-size: 2.3rem;
+  font-weight: 600;
+}
+.product-p{
+  font-size: .8rem;
+  font-weight: 600;
+}
+.product-btn{
+  background-color: #E02C6D;
+  padding: 10px 15px;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  border: 0;
+  margin-top: 10px;
+}
+/* footer-contener */
+.footer-color{
+  color:white;
+  
+}
+.footer-content{
+  max-width: 1440px;
+  background-color: rgb(72, 72, 191);
+  text-align: center;
+  height: 150px;
+  justify-content: center;
+  align-items: center;
+}
